@@ -1,16 +1,7 @@
 # 🥉 Gemma 4 Developer Agent
 
-\<p align="center">
-&#x20; \<strong>A Kaggle competition project building a code-focused AI agent powered by Gemma 4.\</strong>
-\</p>
+A Kaggle competition project building a code-focused AI agent powered by Gemma 4.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Kaggle-Bronze%20Medal-CD7F32?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-Bronze%20Medal-CD7F32?style=for-the-badge\&logo=kaggle\&logoColor=white)" alt="Bronze Medal"/>
-&#x20; \<img src="[https://img.shields.io/badge/Rank-538%20%2F%207142-blue?style=for-the-badge](https://img.shields.io/badge/Rank-538%20%2F%207142-blue?style=for-the-badge)" alt="Competition Rank"/>
-&#x20; \<img src="[https://img.shields.io/badge/Model-Gemma%204-4285F4?style=for-the-badge](https://img.shields.io/badge/Model-Gemma%204-4285F4?style=for-the-badge)" alt="Gemma 4"/>
-\</p>
-
----
 
 ## 🏆 Competition Achievement
 
