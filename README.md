@@ -1,19 +1,16 @@
-# 🥉 Gemma 4 Developer Agent
+# Gemma 4 Developer Agent
 
 A Kaggle competition project building a code-focused AI agent powered by Gemma 4.
 
 
-## 🏆 Competition Achievement
+## Competition Achievement
 
-\<p align="center">
-&#x20; \<strong>🥉 Bronze Medal\</strong>\<br/>
-&#x20; \<span>538th place out of 7,142 teams\</span>\<br/>
-&#x20; \<strong>Top 7.5% of participants\</strong>
-\</p>
+- Bronze Medal
+538th place out of 7,142 teams
 
 This project was developed for the **Gemma 4 Developer Agent** Kaggle competition. The goal was to configure and package a code-oriented AI agent using the provided competition environment and starter submission.
 
-## 📌 Project Overview
+## Project Overview
 
 The submission uses Google's Gemma 4 model in an agent-based workflow designed to interact with a codebase through a set of development tools.
 
@@ -25,7 +22,7 @@ The project focuses on:
 - Setting evaluation limits and execution parameters.
 - Packaging the submission in the format required by the competition.
 
-## 🧠 Model & Configuration
+## Model & Configuration
 
 | Component             | Configuration                 |
 | --------------------- | ----------------------------- |
@@ -36,7 +33,7 @@ The project focuses on:
 | Maximum output tokens | `8192`                        |
 | Thinking budget       | `4096`                        |
 
-## 🛠️ Agent Capabilities
+## Agent Capabilities
 
 The agent is configured with tools that support interaction with a software repository.
 
@@ -52,7 +49,7 @@ The agent is configured with tools that support interaction with a software repo
 | `search_similar_code` | Find similar code patterns      |
 | `get_code_subgraph`   | Explore code relationships      |
 
-## ⚙️ Evaluation Settings
+## Evaluation Settings
 
 The agent was configured with the following execution limits:
 
@@ -64,7 +61,7 @@ evaluation:
   max_turns: 80
 ```
 
-## 📂 Project Structure
+## Project Structure
 
 The submission package contains the agent configuration, prompts, evaluation settings, and adapter assets.
 
@@ -84,7 +81,7 @@ submission/
     └── tool_lora/
 ```
 
-## 🚀 Implementation Workflow
+## Implementation Workflow
 
 The Kaggle notebook follows this workflow:
 
@@ -95,24 +92,19 @@ The Kaggle notebook follows this workflow:
 5. **Evaluation configuration** — Set execution limits for tool calls, turns, and runtime.
 6. **Submission packaging** — Assemble the submission directory and create the ZIP archive for competition submission.
 
-## 📊 Final Result
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Final%20Rank-538th-gold?style=for-the-badge](https://img.shields.io/badge/Final%20Rank-538th-gold?style=for-the-badge)" alt="Final Rank"/> \</p>
+## Final Result
 
 | Metric                 |              Result |
 | ---------------------- | ------------------: |
 | Final placement        |           **538th** |
 | Total teams            |           **7,142** |
 | Approximate percentile |        **Top 7.5%** |
-| Award                  | **🥉 Bronze Medal** |
+| Award                  | **Bronze Medal** |
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 Thanks to Kaggle and Google for organizing the competition and providing the Gemma 4 model and starter resources.
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Built with Gemma 4 · Submitted to Kaggle\</strong>\<br/>
-&#x20; 🥉 Bronze Medal — Top 7.5%
-\</p>
+
